@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ガンダム歴史年表アーカイブ — 時系列・正史／外伝／パラレル解説（非公式）</title>
+  <meta name="description" content="機動戦士ガンダム全シリーズを劇中時系列順・公開年順に整理。宇宙世紀の本流正史・外伝・IFパラレル（THE ORIGIN、サンダーボルト、GQuuuuuuX等）とアナザー各世紀の関係をオリジナル図解で解説する非公式ファンアーカイブ。">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="ガンダム歴史年表アーカイブ（非公式）">
+  <meta property="og:title" content="ガンダム歴史年表アーカイブ — 時系列・正史／外伝／パラレル解説">
+  <meta property="og:description" content="宇宙世紀の本流・外伝・IF分岐から独立世界線（アナザー）まで、全43作品の劇中時系列と正史の位置づけを図解と解説で整理。">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Shippori+Mincho+B1:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ガンダム歴史年表アーカイブ（非公式）",
+    "description": "ガンダムシリーズの時系列と正史・外伝・パラレル関係をオリジナル図解と解説で整理する非公式ファンWebサイト",
+    "inLanguage": "ja",
+    "author": {
+      "@type": "Person",
+      "name": "Darksan",
+      "url": "https://github.com/PG-Darksan"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ガンダム歴史年表アーカイブ トップへ">
+        <img src="./favicon.svg" alt="" width="34" height="34" class="brand-icon">
+        <span class="brand-text">
+          <span class="brand-title">ガンダム歴史年表アーカイブ</span>
+          <span class="brand-sub">UNOFFICIAL CHRONOLOGY &amp; CANON GUIDE</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="ページ内ナビゲーション">
+        <a href="#canon-guide">正史の見方</a>
+        <a href="#branch-diagram">分岐図</a>
+        <a href="#timeline">時系列年表</a>
+        <a href="#routes">視聴ルート</a>
+        <a href="#official-digest">公式映像</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="ダークテーマに切り替え" aria-pressed="false">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M16.5 11.7A6.8 6.8 0 0 1 8.3 3.5a6.8 6.8 0 1 0 8.2 8.2Z"/>
+          </svg>
+          <span id="theme-label">ダーク</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ヒーロー -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">UNOFFICIAL FAN ARCHIVE · 1979 – 2027</p>
+          <h1 class="hero-title">ガンダム全史を、<br>時系列と「正史」で読み解く。</h1>
+          <p class="hero-lead">
+            1979年の『機動戦士ガンダム』から、『GQuuuuuuX』『閃光のハサウェイ キルケーの魔女』『SEED FREEDOM ZERO』まで。
+            「どれが宇宙世紀の本流で、どれが外伝やIFなのか」「どの順番で観ればよいか」を、独自年表と分岐図解で明快に整理しました。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#timeline">時系列年表を見る</a>
+            <a class="btn btn-secondary" href="#routes">おすすめ視聴ルート</a>
+          </div>
+          <p class="hero-disclaimer">
+            ※ 個人による非公式ファン解説サイトです。公式画像の無断転載・直リンクは一切使用せず、オリジナル図解と検証済み公式YouTube埋め込みのみで構成しています。
+          </p>
+        </div>
+
+        <aside class="hero-index" aria-label="収録アーカイブ概要">
+          <div class="index-header">
+            <span class="index-code">ARCHIVE SUMMARY</span>
+            <span class="index-updated">2026年12月時点</span>
+          </div>
+          <dl class="index-stats">
+            <div class="stat-item">
+              <dt>収録作品数</dt>
+              <dd id="stat-total-works">43</dd>
+            </div>
+            <div class="stat-item">
+              <dt>宇宙世紀・未来系</dt>
+              <dd id="stat-uc-works">25</dd>
+            </div>
+            <div class="stat-item">
+              <dt>独立世界線・ビルド</dt>
+              <dd id="stat-au-works">18</dd>
+            </div>
+            <div class="stat-item">
+              <dt>正史ポジション分類</dt>
+              <dd>6区分</dd>
+            </div>
+          </dl>
+          <div class="index-note">
+            <p><strong>劇中時系列順</strong>と<strong>公開・放送年順</strong>をワンクリックで切替可能。各作品の「正史判定の理由」まで詳しく解説しています。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 正史とは何か？ガイド -->
+    <section class="section" id="canon-guide" aria-labelledby="canon-guide-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">01 · UNDERSTANDING CANON</p>
+          <h2 class="section-title" id="canon-guide-heading">ガンダムにおける「正史」とは何か？</h2>
+          <p class="section-desc">
+            ガンダムシリーズは45年以上の歴史の中で多数の映像・小説・漫画が生まれたため、「正史」の定義を知っておくと世界観の迷子にならずに楽しめます。
+          </p>
+        </div>
+
+        <div class="principles-grid" id="canon-principles"></div>
+
+        <div class="legend-block">
+          <div class="legend-head">
+            <h3 class="legend-title">本サイトの6段階ポジション分類（クリックで下の年表を絞り込み）</h3>
+          </div>
+          <div class="legend-grid" id="canon-legend"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 宇宙世紀 分岐図解 -->
+    <section class="section section-tinted" id="branch-diagram" aria-labelledby="branch-diagram-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">02 · UNIVERSAL CENTURY BRANCH MAP</p>
+          <h2 class="section-title" id="branch-diagram-heading">宇宙世紀：本流・外伝・パラレル分岐図</h2>
+          <p class="section-desc">
+            中央の太い幹線が宇宙世紀の「本流正史」、上段が同時期の別戦線を描く「外伝・並走」、下段が設定再構築や歴史分岐（IF）を描く「パラレル・次世紀」です。各ボックスをクリックすると詳細解説が開きます。
+          </p>
+        </div>
+
+        <div class="diagram-frame">
+          <div class="diagram-scroll" id="canon-tree-container" aria-label="宇宙世紀の分岐チャート"></div>
+          <p class="diagram-caption">
+            ※ 横幅の狭い画面では左右にスクロールできます。各作品ノードはキーボード操作（Tab / Enter）にも対応しています。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- メイン：インタラクティブ時系列年表 -->
+    <section class="section" id="timeline" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">03 · INTERACTIVE CHRONOLOGY</p>
+          <h2 class="section-title" id="timeline-heading">全シリーズ時系列・正史年表</h2>
+          <p class="section-desc">
+            世界線・正史ポジション・検索ワードで絞り込み、劇中の年代順または現実の公開・放送年順で全作品を比較できます。
+          </p>
+        </div>
+
+        <!-- 視聴ルート絞り込み通知バナー -->
+        <div class="route-active-banner" id="route-active-banner" hidden>
+          <div class="route-active-info">
+            <span class="route-active-tag">視聴ルート表示中</span>
+            <strong id="route-active-name"></strong>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="clear-route-btn">ルート絞り込みを解除</button>
+        </div>
+
+        <!-- フィルタコントロール -->
+        <div class="controls-panel" role="region" aria-label="年表フィルタおよび並び替え">
+          <div class="control-row control-row--tabs">
+            <div class="group-tabs" role="tablist" aria-label="世界線グループ">
+              <button type="button" class="group-tab" role="tab" data-group="all" aria-selected="true">すべて</button>
+              <button type="button" class="group-tab" role="tab" data-group="uc" aria-selected="false">宇宙世紀・未来系</button>
+              <button type="button" class="group-tab" role="tab" data-group="alternate" aria-selected="false">アナザー（独立世界線）</button>
+              <button type="button" class="group-tab" role="tab" data-group="build" aria-selected="false">ビルド系</button>
+            </div>
+
+            <div class="sort-toggle" role="group" aria-label="並び順切替">
+              <button type="button" class="sort-btn" data-sort="timeline" aria-pressed="true">劇中時系列順</button>
+              <button type="button" class="sort-btn" data-sort="release" aria-pressed="false">公開・放送年順</button>
+            </div>
+          </div>
+
+          <div class="control-row control-row--filters">
+            <label class="field">
+              <span class="field-label">正史ポジション</span>
+              <select id="filter-canon" class="field-select">
+                <option value="all">すべての区分</option>
+                <option value="main">宇宙世紀・本流正史</option>
+                <option value="sidestory">宇宙世紀・外伝 / 並走</option>
+                <option value="parallel">宇宙世紀・パラレル / IF</option>
+                <option value="far-future">遥か未来・収束枠</option>
+                <option value="alternate">独立世界線（アナザー）</option>
+                <option value="build">ビルド系（ガンプラ世界）</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span class="field-label">世紀・世界線</span>
+              <select id="filter-timeline" class="field-select">
+                <option value="all">すべての世紀・世界線</option>
+              </select>
+            </label>
+
+            <label class="field field--search">
+              <span class="field-label">キーワード検索</span>
+              <input type="search" id="filter-search" class="field-input" placeholder="例：一年戦争、シャア、ハサウェイ、SEED、0085...">
+            </label>
+
+            <div class="filter-reset-wrap">
+              <button type="button" class="btn btn-ghost btn-sm" id="reset-filters-btn">条件をリセット</button>
+            </div>
+          </div>
+
+          <div class="results-meta">
+            <p class="results-count" id="results-count" aria-live="polite"></p>
+            <p class="results-hint">各カードの「正史解説・詳細」から判定理由・前後作品・公式動画を確認できます</p>
+          </div>
+        </div>
+
+        <!-- 年表出力エリア -->
+        <div class="timeline-output" id="timeline-output"></div>
+      </div>
+    </section>
+
+    <!-- おすすめ視聴ルート -->
+    <section class="section section-tinted" id="routes" aria-labelledby="routes-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">04 · RECOMMENDED WATCH ORDERS</p>
+          <h2 class="section-title" id="routes-heading">目的別おすすめ視聴ルート</h2>
+          <p class="section-desc">
+            「どこから観始めればいいかわからない」という方向けに、代表的な4つの入り口をまとめました。ルートを選ぶと上の年表で該当作品だけを順番に確認できます。
+          </p>
+        </div>
+
+        <div class="routes-grid" id="routes-grid"></div>
+      </div>
+    </section>
+
+    <!-- 公式映像ダイジェスト（オンデマンド埋め込み） -->
+    <section class="section" id="official-digest" aria-labelledby="digest-heading">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">05 · OFFICIAL VIDEO REFERENCE</p>
+          <h2 class="section-title" id="digest-heading">公式チャンネル映像で振り返る宇宙世紀</h2>
+          <p class="section-desc">
+            映像での復習には、バンダイナムコフィルムワークス公式YouTubeチャンネル「ガンダムチャンネル」が公開している正規の埋め込み映像をご利用いただけます。
+          </p>
+        </div>
+
+        <div class="digest-card">
+          <div class="digest-info">
+            <span class="digest-channel" id="digest-channel">公式YouTube · ガンダムチャンネル</span>
+            <h3 class="digest-title" id="digest-title"></h3>
+            <p class="digest-desc" id="digest-desc"></p>
+            <div class="digest-actions">
+              <button type="button" class="btn btn-primary" id="load-digest-video-btn">公式動画をこの場で読み込む</button>
+              <a class="btn btn-secondary" id="digest-direct-link" href="https://www.youtube.com/@GUNDAM" target="_blank" rel="noopener noreferrer">YouTube公式で直接見る ↗</a>
+            </div>
+          </div>
+          <div class="digest-player-box" id="digest-player-box">
+            <div class="video-facade" id="digest-facade">
+              <div class="video-facade-inner">
+                <span class="video-facade-badge">YouTube 公式埋め込み（クリックで読込）</span>
+                <p class="video-facade-text">プライバシー保護と高速表示のため、ボタンを押した時点でのみ公式YouTubeプレーヤーを読み込みます。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 独立枠：運営者が開発したアプリの紹介（PR・ガンダム要素なし） -->
+    <section class="creator-app-section" id="creator-app" aria-labelledby="creator-app-heading">
+      <div class="container">
+        <div class="creator-app-card">
+          <div class="creator-app-head">
+            <span class="creator-app-badge">PR · 運営者が開発したアプリ</span>
+            <span class="creator-app-separation-note">※ 本サイトの解説テーマ・各作品権利元とは無関係な運営者自身の開発アプリです</span>
+          </div>
+
+          <div class="creator-app-body">
+            <div class="creator-app-brand">
+              <img src="./assets/hisator-logo.webp" alt="HisatorNotebook アプリアイコン" width="68" height="68" class="creator-app-logo" decoding="async">
+              <div>
+                <p class="creator-app-eyebrow">ALL-IN-ONE AI WORKSPACE</p>
+                <h2 class="creator-app-title" id="creator-app-heading">HisatorNotebook</h2>
+                <p class="creator-app-sub">Windows / Android 対応ノート＆思考整理アプリ</p>
+              </div>
+            </div>
+
+            <p class="creator-app-desc">
+              マインドマップ・ノート・PDF編集・動画メモ・AI連携をひとつのワークスペースに統合した知識整理アプリです。学習メモの体系化や複雑な資料・年表の下調べ、日々のアイデア整理まで幅広く活用できます。
+            </p>
+
+            <ul class="creator-app-features" aria-label="主な機能">
+              <li>マインドマップ</li>
+              <li>ノート・PDF編集</li>
+              <li>動画タイムスタンプメモ</li>
+              <li>AI連携（Gemini / ChatGPT / Claude）</li>
+            </ul>
+
+            <div class="creator-app-actions">
+              <a class="btn btn-primary" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook 公式サイトを見る ↗</a>
+              <a class="btn btn-secondary" href="https://pg-darksan.github.io/" target="_blank" rel="noopener noreferrer">運営者の他サイト一覧（Darksan Works） ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-legal">
+        <h2 class="footer-heading">免責事項・著作権および引用方針について</h2>
+        <p>
+          当サイト「ガンダム歴史年表アーカイブ」は、個人（Darksan）が制作・運営する<strong>非公式のファン解説サイト</strong>であり、株式会社バンダイナムコフィルムワークスおよび関係各社とは一切関係ありません。
+        </p>
+        <p>
+          本サイトでは、権利元の著作権ポリシーを尊重し、公式サイトやアニメ本編の画像・スクリーンショット・設定画等の無断転載および画像直リンクを一切行っていません。掲載している解説文章・年表データ・分岐図解はすべて独自に制作したものであり、動画については公式YouTubeチャンネルが公開・埋め込み許可している正規プレーヤーのみを補助資料としてオンデマンド利用しています。
+        </p>
+        <p>
+          記載されている作品名・団体名・固有名詞等は各権利所有者の商標または登録商標です。また、ページ下部に掲載している「HisatorNotebook」はサイト運営者が独自に開発・公開しているアプリであり、解説対象の作品・権利元との公式な提携や関係はありません。
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3 class="footer-subheading">関連公式リンク・リポジトリ</h3>
+        <ul>
+          <li><a href="https://gundam-official.com/" target="_blank" rel="noopener noreferrer">GUNDAM Official Website（公式） ↗</a></li>
+          <li><a href="https://www.youtube.com/@GUNDAM" target="_blank" rel="noopener noreferrer">YouTube ガンダムチャンネル（公式） ↗</a></li>
+          <li><a href="https://www.bnfw.co.jp/security/copyright/" target="_blank" rel="noopener noreferrer">バンダイナムコフィルムワークス 著作権方針 ↗</a></li>
+          <li><a href="https://github.com/PG-Darksan/gundam-history" target="_blank" rel="noopener noreferrer">GitHub リポジトリ（PG-Darksan/gundam-history） ↗</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 作品詳細モーダル -->
+  <div class="modal-backdrop" id="work-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" role="document">
+      <div class="modal-top" id="modal-top">
+        <div class="modal-motif" id="modal-motif"></div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="モーダルを閉じる">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./diagrams.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
