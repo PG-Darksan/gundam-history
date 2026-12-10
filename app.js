@@ -245,7 +245,7 @@
             </button>
             ${
               hasVideo
-                ? `<span class="video-tag" title="詳細画面で公式YouTube動画を再生できます">▶ 公式動画あり</span>`
+                ? `<span class="video-tag" title="詳細画面で公式YouTube動画を再生">▶ 公式動画あり</span>`
                 : `<span class="video-tag">テキスト・図解解説</span>`
             }
           </div>
@@ -274,7 +274,7 @@
       countEl.textContent = "該当する作品：0件";
       output.innerHTML = `
         <div class="empty-state">
-          <p>条件に一致する作品が見つかりませんでした。検索ワードやフィルタを緩めてお試しください。</p>
+          <p>条件に一致する作品なし。検索語やフィルタを緩めて再検索</p>
         </div>
       `;
       return;
@@ -500,7 +500,7 @@
     loadBtn.addEventListener("click", () => {
       playerBox.innerHTML = createYouTubeEmbedHtml(SPECIAL_VIDEO.id, SPECIAL_VIDEO.title);
       loadBtn.disabled = true;
-      loadBtn.textContent = "公式プレーヤーを読み込みました";
+      loadBtn.textContent = "公式プレーヤーを読み込み済み";
     });
   }
 
