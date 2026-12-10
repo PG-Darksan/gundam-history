@@ -1343,7 +1343,7 @@ select {
 }
 
 /* ==========================================================================
-   Independent Creator App Section (PR — Completely Separate)
+   PR (HisatorNotebook) — 本文の後の広告 1 枠
    ========================================================================== */
 
 .creator-app-section {
@@ -1360,28 +1360,14 @@ select {
   box-shadow: var(--shadow-sm);
 }
 
-.creator-app-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem 1rem;
-  padding: 0.7rem 1.4rem;
-  background: var(--bg-subtle);
-  border-bottom: 1px solid var(--line-subtle);
-}
-
 .creator-app-badge {
+  display: block;
+  margin-bottom: 0.15rem;
   font-family: var(--font-mono);
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   color: var(--ink-primary);
-}
-
-.creator-app-separation-note {
-  font-size: 0.78rem;
-  color: var(--ink-muted);
 }
 
 .creator-app-body {
@@ -1401,15 +1387,6 @@ select {
   flex-shrink: 0;
 }
 
-.creator-app-eyebrow {
-  margin: 0 0 0.15rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.09em;
-  color: var(--accent-navy);
-}
-
 .creator-app-title {
   margin: 0;
   font-family: var(--font-serif);
@@ -1421,32 +1398,6 @@ select {
   margin: 0.18rem 0 0;
   font-size: 0.85rem;
   color: var(--ink-muted);
-}
-
-.creator-app-desc {
-  margin: 0 0 1.05rem;
-  font-size: 0.93rem;
-  color: var(--ink-secondary);
-  max-width: 68ch;
-}
-
-.creator-app-features {
-  list-style: none;
-  margin: 0 0 1.35rem;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.creator-app-features li {
-  padding: 0.28rem 0.7rem;
-  border-radius: 4px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--line-subtle);
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--ink-primary);
 }
 
 .creator-app-actions {
