@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://gundam-history.hisator-notebook.com/sitemap.xml
